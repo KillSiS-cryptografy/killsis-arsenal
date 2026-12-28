@@ -1,0 +1,28 @@
+{
+  "thresholds": {
+    "hid_fast_ms": 18,
+    "hid_burst_keys": 12,
+    "rogue_signal_jump_db": 25,
+    "ook_short_us": 450,
+    "ook_long_us": 1100,
+    "new_device_alert": true
+  },
+  "parts": {
+    "sdr": {"part": "RTL-SDR Blog V4 dongle + antenna", "price_eur": "35-45", "needs": "NEEDS ANTENNA"},
+    "wifi": {"part": "WiFi adapter with monitor mode, Alfa AWUS036ACH class", "price_eur": "45-70", "needs": "NEEDS ADAPTER"},
+    "nfc": {"part": "PN532 NFC module, UART mode", "price_eur": "8-15", "needs": "NEEDS ADAPTER"},
+    "rfid": {"part": "RDM6300 125 kHz reader", "price_eur": "5-10", "needs": "NEEDS ADAPTER"},
+    "ble": {"part": "Bluetooth 4.0+ adapter, built-in is fine", "price_eur": "0-15", "needs": "NEEDS ADAPTER"},
+    "ir": {"part": "TSOP38238 IR receiver or Flipper .ir files", "price_eur": "1-5", "needs": "NEEDS ADAPTER"}
+  },
+  "tools": {
+    "rtl_power": "rtl_power",
+    "rtl_sdr": "rtl_sdr",
+    "nmcli": "nmcli",
+    "iw": "iw",
+    "hcitool": "hcitool",
+    "lsusb": "lsusb"
+  },
+  "library_file": "cards.json",
+  "history_file": "wifi_history.json"
+}
